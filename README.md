@@ -29,6 +29,8 @@ Interesse for offisielle nyutgivelser kan også vises ved å stemme på [GOG Dre
 
 Håper Nasjonalbiblioteket endelig får gang på spill-arkivering de neste åra!
 
+Edit:  [Oppdatering fra en som jobber på Nasjonalbiblioteket](https://www.reddit.com/r/norge/comments/1ya4g2j/fl%C3%A5klypa_grand_prix_spillet_fyller_26_%C3%A5r_i_dag/19tkfwvjebmxt/).
+
 ---
 
 ### Tilgang til spillet
