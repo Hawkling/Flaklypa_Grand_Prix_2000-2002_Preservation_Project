@@ -53,6 +53,7 @@ Guider uten Windows: [Linux via Lutris](https://lutris.net/games/pinchcliffe-gra
 4. Oppdater med `FGPGOLD_UPD12.exe` - Inkludert i archive.org. - [FlåklypaFix](https://sites.google.com/view/flaklypafix/) har arkivert den siste oppdateringen til flere versjoner.
 5. Erstatt `FGP.exe` i installasjonsmappen `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable) - Samme fil er inkludert i archive.org "Crack" mappen.
 >> Norsk windows: `C:\Programfiler (x86)\Flåklypa Grand Prix`
+
 > Du kan prøve å spille nå, men **med nyere operativsystemer og skjermer er det er sterkt anbefalt med dgVoodoo2, for "Borderless windowed fullscreen" og høyere oppløsning.**
 > 
 > **Dette hindrer svart skjerm!**
